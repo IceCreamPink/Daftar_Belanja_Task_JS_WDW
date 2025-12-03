@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Daftar Belanja</title>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.6.0/jquery.min.js"></script>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <div class="container">
+        <h1>Daftar Belanja</h1>
+
+        <div class="input-section">
+            <input type="text" id="itemInput" placeholder="Tambahkan barang belanja...">
+            <button id="addBtn">Tambah</button>
+        </div>
+
+        <div class="stats-section">
+            <div class="stat-item">
+                <div class="stat-number" id="totalCount">0</div>
+                <div class="stat-label">Total Item</div>
+            </div>
+            <div class="stat-item">
+                <div class="stat-number" id="activeCount">0</div>
+                <div class="stat-label">Belum Dibeli</div>
+            </div>
+            <div class="stat-item">
+                <div class="stat-number" id="boughtCount">0</div>
+                <div class="stat-label">Sudah Dibeli</div>
+            </div>
+        </div>
+
+        <div class="filter-section">
+            <div class="filter-buttons">
+                <button class="filter-btn active" data-filter="all">Semua</button>
+                <button class="filter-btn" data-filter="active">Belum Dibeli</button>
+                <button class="filter-btn" data-filter="bought">Sudah Dibeli</button>
+            </div>
+        </div>
+
+        <ul class="shopping-list" id="shoppingList">
+            <li class="empty-state">Belum ada barang. Tambahkan barang pertama Anda!</li>
+        </ul>
+    </div>
+
+    <script src="js/script.js"></script>
+</body>
+
+</html>
